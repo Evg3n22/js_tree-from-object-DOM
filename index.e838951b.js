@@ -1,0 +1,2 @@
+var e={Drink:{Wine:{},Schnaps:{}},Fruit:{Red:{Cherry:{},Strawberry:{}},Yellow:{Banana:{},Pineapple:{}}}};document.addEventListener("DOMContentLoaded",function(){var n=document.querySelector("#tree");n||((n=document.createElement("div")).id="tree",document.body.appendChild(n)),function e(n,t){var r=document.createElement("ul");for(var d in t){var a=document.createElement("li");a.textContent=d,Object.keys(t[d]).length>0&&e(a,t[d]),r.appendChild(a)}n.appendChild(r)}(n,e)});
+//# sourceMappingURL=index.e838951b.js.map
